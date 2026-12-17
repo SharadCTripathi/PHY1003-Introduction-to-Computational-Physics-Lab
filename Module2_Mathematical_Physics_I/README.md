@@ -1,84 +1,18 @@
-# Module 2 – Mathematical Physics I: Vector and Matrix Methods
+# Module 2: Mathematical Physics I - Vector and Matrix Methods
 
-This module introduces computational implementation of vector algebra and matrix operations which are fundamental tools in physics.
+**Lecture Hours:** 8 | **Course Outcomes:** CO1, CO2, CO3 | **Format:** Python scripts (`.py`) via Anaconda Prompt
 
-Students learn to represent scalars and vectors computationally and perform mathematical operations using Python.
+Covers scalar and vector algebra, triple products, vector calculus operators (gradient, divergence, curl), loop-based matrix multiplication, Gaussian elimination, Gauss-Jordan matrix inversion, linear systems ($Ax = b$), and eigenvalue problems.
 
----
+**Syllabus Hands-On Session 2:** Matrix operations and vectors.  
+**Textbooks:** Stickler & Schachinger, Ch. 3-4; Landau, Paez & Bordeianu, Ch. 4-5.
 
-## Learning Objectives
+## Contents
 
-After completing this module students will be able to:
-
-• represent scalar and vector quantities computationally  
-• perform vector algebra operations  
-• compute scalar and vector products  
-• evaluate vector differential operators  
-• implement matrix methods using Python  
-
----
-
-## Topics Covered
-
-Scalars and vectors  
-
-Collinear vectors  
-
-Addition and subtraction of vectors  
-
-Scalar product  
-
-Vector product  
-
-Vector triple product  
-
-Gradient  
-
-Divergence  
-
-Curl  
-
-Matrix methods  
-
-Matrix operations  
-
-Arrays  
-
----
-
-## Typical Experiments
-
-Lab05 – Vector Representation and Operations  
-
-Lab06 – Scalar and Vector Products  
-
-Lab07 – Gradient, Divergence and Curl  
-
-Lab08 – Matrix Operations and Arrays  
-
----
-
-## Required Python Libraries
-
-NumPy  
-
-Matplotlib  
-
----
-
-## Expected Skills
-
-Students should be able to perform vector and matrix operations computationally and apply these tools in solving physical problems.
-
----
-
-Course Developed by
-
-Dr. Sharad Chandra Tripathi  
-Employee ID: 100015  
-School of Advanced Sciences and Languages  
-VIT Bhopal University  
-
-PHY1003 – Introduction to Computational Physics Lab  
-
-© 2026 Dr. Sharad Chandra Tripathi. All rights reserved.
+| Unit | Focus | Reference Plot | Run Command (from Repository Root) |
+| :--- | :--- | :--- | :--- |
+| [Tutorial 02](Tutorial_02_Vectors_Matrices.md) | Vector flowcharts, conservative fields, Gauss-Jordan, eigenvalues | - | Pen-and-paper tutorial |
+| [Lab 05](Lab05_Vector_Representation_Operations/README.md) | Vector algebra, angles, cross products, and coplanarity | [Plot](../assets/figures/lab05_example.png) | `python -m Module2_Mathematical_Physics_I.Lab05_Vector_Representation_Operations.lab05_starter` |
+| [Lab 06](Lab06_Scalar_Vector_Products_Fields/README.md) | Gradient, divergence, curl, and conservative fields | [Plot](../assets/figures/lab06_example.png) | `python -m Module2_Mathematical_Physics_I.Lab06_Scalar_Vector_Products_Fields.lab06_starter` |
+| [Lab 07](Lab07_Matrix_Operations_Gauss_Elimination/README.md) | Loop matrix multiplication, symmetric split, Gauss elimination | [Plot](../assets/figures/lab07_example.png) | `python -m Module2_Mathematical_Physics_I.Lab07_Matrix_Operations_Gauss_Elimination.lab07_starter` |
+| [Lab 08](Lab08_Gauss_Jordan_Inverse_Eigenvalues/README.md) | Gauss-Jordan inverse, $AB=C$, and power-iteration eigenvalues | [Plot](../assets/figures/lab08_example.png) | `python -m Module2_Mathematical_Physics_I.Lab08_Gauss_Jordan_Inverse_Eigenvalues.lab08_starter` |

@@ -1,82 +1,20 @@
-# Module 5 – Particle Dynamics II: Oscillatory Systems
+# Module 5: Particle Dynamics II - Oscillatory Systems
 
-This module focuses on computational modeling of oscillatory motion in physical systems.
+**Lecture Hours:** 7 | **Course Outcomes:** CO1, CO2, CO3, CO4 | **Format:** Python solver (`.py`) + Jupyter Notebook (`.ipynb`)
 
-Students will study harmonic and anharmonic oscillations and analyze the influence of external forces and damping.
+Models simple harmonic motion, phase space and energy conservation, coupled oscillators, anharmonic and large-angle oscillations, damped oscillators, and motion in resistive media.
 
----
+**Syllabus Hands-On Sessions 4 and 5:** Simple harmonic oscillator (`Lab 21`) and Damped harmonic oscillator (`Lab 25`).  
+**Textbooks:** Stickler & Schachinger, Ch. 8-9; Landau, Paez & Bordeianu, Ch. 11-12.
 
-## Learning Objectives
+## Contents
 
-After completing this module students will be able to:
-
-• simulate simple harmonic motion  
-• analyze energy and phase of oscillatory systems  
-• model coupled oscillators  
-• study anharmonic oscillations  
-• simulate motion in dissipative environments  
-
----
-
-## Topics Covered
-
-Simple harmonic motion  
-
-Simple harmonic oscillator  
-
-Energy of simple harmonic oscillator  
-
-Phase of simple harmonic oscillator  
-
-Two-body harmonic oscillator  
-
-Anharmonic oscillations  
-
-Motion in a frictional environment  
-
-Motion in a drag environment  
-
----
-
-## Typical Experiments
-
-Lab21 – Simple Harmonic Motion Simulation  
-
-Lab22 – Energy and Phase of SHM  
-
-Lab23 – Two Body Harmonic Oscillator  
-
-Lab24 – Anharmonic Oscillator  
-
-Lab25 – Motion in a Frictional Medium  
-
-Lab26 – Motion with Drag Forces  
-
----
-
-## Required Python Libraries
-
-NumPy  
-
-Matplotlib  
-
-SciPy  
-
----
-
-## Expected Skills
-
-Students should be able to simulate oscillatory systems and analyze the influence of damping and nonlinear effects.
-
----
-
-Course Developed by
-
-Dr. Sharad Chandra Tripathi  
-Employee ID: 100015  
-School of Advanced Sciences and Languages  
-VIT Bhopal University  
-
-PHY1003 – Introduction to Computational Physics Lab  
-
-© 2026 Dr. Sharad Chandra Tripathi. All rights reserved.
+| Unit | Focus | Reference Plot | Solver Command (from Repository Root) |
+| :--- | :--- | :--- | :--- |
+| [Tutorial 05](Tutorial_05_Oscillators_Phase_Space.md) | Parallel springs, Euler-Cromer, damping regimes, normal modes | - | Pen-and-paper tutorial |
+| [Lab 21](Lab21_Simple_Harmonic_Motion/README.md) | SHM kinematics and Euler vs. Euler-Cromer stability | [Plot](../assets/figures/lab21_example.png) | `python -m Module5_Particle_Dynamics_II.Lab21_Simple_Harmonic_Motion.lab21_solver` |
+| [Lab 22](Lab22_Energy_Phase_SHM/README.md) | SHM energy curves, phase portraits, platform/spring problems | [Plot](../assets/figures/lab22_example.png) | `python -m Module5_Particle_Dynamics_II.Lab22_Energy_Phase_SHM.lab22_solver` |
+| [Lab 23](Lab23_Two_Body_Harmonic_Oscillator/README.md) | Coupled two-body oscillator, normal modes, and beats | [Plot](../assets/figures/lab23_example.png) | `python -m Module5_Particle_Dynamics_II.Lab23_Two_Body_Harmonic_Oscillator.lab23_solver` |
+| [Lab 24](Lab24_Anharmonic_Oscillator/README.md) | Large-angle pendulum and Duffing anharmonic oscillator | [Plot](../assets/figures/lab24_example.png) | `python -m Module5_Particle_Dynamics_II.Lab24_Anharmonic_Oscillator.lab24_solver` |
+| [Lab 25](Lab25_Damped_Harmonic_Oscillator/README.md) | Underdamped, critically damped, and overdamped motion | [Plot](../assets/figures/lab25_example.png) | `python -m Module5_Particle_Dynamics_II.Lab25_Damped_Harmonic_Oscillator.lab25_solver` |
+| [Lab 26](Lab26_Motion_With_Drag_Forces/README.md) | Linear drag terminal velocity and quadratic air-drag trajectories | [Plot](../assets/figures/lab26_example.png) | `python -m Module5_Particle_Dynamics_II.Lab26_Motion_With_Drag_Forces.lab26_solver` |

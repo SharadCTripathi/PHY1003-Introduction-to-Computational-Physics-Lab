@@ -1,99 +1,20 @@
-# Module 3 – Mathematical Physics II: Numerical Methods and Statistical Analysis
+# Module 3: Mathematical Physics II - Numerical Methods and Statistical Analysis
 
-This module focuses on computational techniques used for numerical analysis and statistical interpretation of data.
+**Lecture Hours:** 10 | **Course Outcomes:** CO1, CO2, CO3 | **Format:** Python scripts (`.py`) via Anaconda Prompt
 
-Students will implement algorithms for solving mathematical problems commonly encountered in physics.
+Covers random number generation, binomial and normal distributions, the Central Limit Theorem, statistical error analysis, finite differences, numerical integration, root finding for non-linear equations, ordinary differential equations, and partial differential equations.
 
----
+**Syllabus Hands-On Session 1:** Integration and differentiation of simple functions (`Lab 11`).  
+**Textbooks:** Stickler & Schachinger, Ch. 5-7; Landau, Paez & Bordeianu, Ch. 5-8 and Ch. 16-17.
 
-## Learning Objectives
+## Contents
 
-After completing this module students will be able to:
-
-• generate sequential and random numbers  
-• analyze statistical properties of datasets  
-• perform error analysis in measurements  
-• implement numerical methods for root finding  
-• compute derivatives and integrals numerically  
-• solve ordinary and partial differential equations  
-
----
-
-## Topics Covered
-
-Sequential numbers  
-
-Random numbers  
-
-Concept of randomness  
-
-Measures of central tendency  
-
-Measures of dispersion  
-
-Frequency distribution  
-
-Error analysis  
-
-Root finding methods  
-
-Simple mathematical functions  
-
-Numerical derivatives and integrals  
-
-Forward difference method  
-
-Backward difference method  
-
-Central difference method  
-
-Ordinary differential equations  
-
-Partial differential equations  
-
----
-
-## Typical Experiments
-
-Lab09 – Random Number Generation  
-
-Lab10 – Statistical Analysis of Data  
-
-Lab11 – Numerical Differentiation and Integration  
-
-Lab12 – Root Finding Methods  
-
-Lab13 – Solving Ordinary Differential Equations  
-
-Lab14 – Introduction to Partial Differential Equations  
-
----
-
-## Required Python Libraries
-
-NumPy  
-
-SciPy  
-
-Matplotlib  
-
-Pandas  
-
----
-
-## Expected Skills
-
-Students should be able to implement numerical algorithms and perform statistical analysis of experimental or simulated data.
-
----
-
-Course Developed by
-
-Dr. Sharad Chandra Tripathi  
-Employee ID: 100015  
-School of Advanced Sciences and Languages  
-VIT Bhopal University  
-
-PHY1003 – Introduction to Computational Physics Lab  
-
-© 2026 Dr. Sharad Chandra Tripathi. All rights reserved.
+| Unit | Focus | Reference Plot | Run Command (from Repository Root) |
+| :--- | :--- | :--- | :--- |
+| [Tutorial 03](Tutorial_03_Numerical_Methods.md) | Binomial probability, error propagation, differences, Simpson's rule | - | Pen-and-paper tutorial |
+| [Lab 09](Lab09_Random_Numbers_CLT/README.md) | LCG random numbers, Binomial PMF, Central Limit Theorem | [Plot](../assets/figures/lab09_example.png) | `python -m Module3_Mathematical_Physics_II.Lab09_Random_Numbers_CLT.lab09_starter` |
+| [Lab 10](Lab10_Statistical_Error_Analysis/README.md) | Descriptive statistics, outliers, and error propagation | [Plot](../assets/figures/lab10_example.png) | `python -m Module3_Mathematical_Physics_II.Lab10_Statistical_Error_Analysis.lab10_starter` |
+| [Lab 11](Lab11_Numerical_Diff_Integration/README.md) | Finite differences, Trapezoidal and Simpson's 1/3 scaling | [Plot](../assets/figures/lab11_example.png) | `python -m Module3_Mathematical_Physics_II.Lab11_Numerical_Diff_Integration.lab11_starter` |
+| [Lab 12](Lab12_Root_Finding_Methods/README.md) | Bisection, Newton-Raphson, and hybrid bracket-safe solver | [Plot](../assets/figures/lab12_example.png) | `python -m Module3_Mathematical_Physics_II.Lab12_Root_Finding_Methods.lab12_starter` |
+| [Lab 13](Lab13_Solving_ODEs/README.md) | Euler and RK4 methods for initial value problems | [Plot](../assets/figures/lab13_example.png) | `python -m Module3_Mathematical_Physics_II.Lab13_Solving_ODEs.lab13_starter` |
+| [Lab 14](Lab14_Introduction_to_PDEs/README.md) | 1D heat diffusion, CFL stability, and 2D Laplace equation | [Plot](../assets/figures/lab14_example.png) | `python -m Module3_Mathematical_Physics_II.Lab14_Introduction_to_PDEs.lab14_starter` |

@@ -4,26 +4,27 @@
 **Solver:** `python -m Module4_Particle_Dynamics_I.Lab19_2D_Elastic_Inelastic_Collisions.lab19_solver`  
 **Notebook:** `jupyter notebook Module4_Particle_Dynamics_I/Lab19_2D_Elastic_Inelastic_Collisions/lab19_simulation.ipynb`
 
-## 1. Physics and Mathematical Background
+Real collisions—from billiard balls to particle scattering—happen in two dimensions rather than along a single line. Here we enforce momentum conservation in vector form and model glancing elastic disk collisions.
 
-In a two-dimensional collision, linear momentum is conserved along both perpendicular axes:
+## 1. Vector Momentum Conservation
+
 $$m_1 \vec{u}_1 + m_2 \vec{u}_2 = m_1 \vec{v}_1 + m_2 \vec{v}_2$$
-When $m_2$ is initially at rest and the collision is elastic with equal masses ($m_1 = m_2$), the two outgoing velocity vectors always separate by $90^\circ$ ($\theta_1 + \theta_2 = 90^\circ$).
+A nice geometric check: when two equal masses collide elastically and one starts at rest, their outgoing velocity vectors always form a $90^\circ$ angle ($\vec{v}_1 \cdot \vec{v}_2 = 0$).
 
-## 2. Worked Demonstration and Reference Plot
+## 2. Worked Example and Reference Plot
 
-The worked example plots the initial and final momentum vectors for an oblique 2D collision ($m_1 = 4.0\text{ kg}$ emerging at $+32^\circ$, $m_2 = 6.1\text{ kg}$ emerging at $-41^\circ$), verifying vector closure $\vec{p}_i = \vec{p}_{1f} + \vec{p}_{2f}$.
+Run `lab19_solver.py` to reconstruct an incoming particle's momentum vector from two scattered fragments emerging at $+32^\circ$ and $-41^\circ$, and view the closed vector triangle:
 
 ![Lab 19 Reference Plot](../../assets/figures/lab19_example.png)
 
-## 3. Coding Tasks in `lab19_solver.py`
+## 3. Your Coding Tasks in `lab19_solver.py`
 
 1. `reconstruct_initial_velocity_2d(m1, v1, theta1_deg, m2, v2, theta2_deg)`: Reconstruct pre-collision `(speed, angle_deg)` of $m_1$.
-2. `verify_2d_momentum_and_energy(m1, u1_vec, m2, u2_vec, v1_vec, v2_vec)`: Return momentum discrepancy and kinetic energy loss.
-3. `elastic_2d_disk_collision(m1, m2, v1_vec, v2_vec, normal_vec)`: Compute 2D normal/tangential elastic disk scattering.
+2. `verify_2d_momentum_and_energy(m1, u1_vec, m2, u2_vec, v1_vec, v2_vec)`: Return momentum error and kinetic energy loss.
+3. `elastic_2d_disk_collision(m1, m2, v1_vec, v2_vec, normal_vec)`: Update 2D velocities along the collision normal while keeping tangential components unchanged.
 
-## 4. Additional Practice Problems
+## 4. Extra Practice Problems
 
-1. **90-Degree Scattering:** Verify numerically using `elastic_2d_disk_collision` that two equal-mass disks always exit at $\vec{v}_1 \cdot \vec{v}_2 = 0$ when one is initially stationary.
-2. **Center-of-Mass Frame:** Transform initial and final velocities into the center-of-mass frame ($\vec{v}_{\text{cm}} = \frac{m_1\vec{u}_1 + m_2\vec{u}_2}{m_1 + m_2}$) and verify total momentum is zero.
-3. **Glancing Impact Sweep:** Vary the impact normal angle from $0^\circ$ to $80^\circ$ and plot the scattering angle of the projectile.
+1. **Right-Angle Scattering:** Verify numerically with `elastic_2d_disk_collision` that equal-mass disks emerge perpendicular to each other whenever the target begins at rest.
+2. **Center-of-Mass Frame:** Subtract $\vec{v}_{\text{cm}} = \frac{m_1\vec{u}_1 + m_2\vec{u}_2}{m_1 + m_2}$ from all velocities and verify total momentum equals zero before and after impact.
+3. **Glancing Angle Sweep:** Vary the collision normal angle from $0^\circ$ to $80^\circ$ and plot the outgoing scattering angle.

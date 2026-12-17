@@ -1,26 +1,26 @@
-# Evaluation Rubrics (`PHY1003` – Google Classroom & GitHub Classroom)
+# How Your Work Is Graded (`PHY1003`)
 
-These standardized 100-point rubrics map directly into **Google Classroom → Assignment → Rubric** and align with Course Outcomes **CO1–CO4**.
+To keep grading transparent across both **Google Classroom** and **GitHub Classroom**, every weekly lab and final project uses these 100-point rubrics aligned with Course Outcomes **CO1–CO4**.
 
 ---
 
-## 1. Weekly Hands-On Lab Rubric (100 Points)
+## 1. Weekly Lab Rubric (100 Points)
 
-| Criterion | Weight | Excellent (90–100%) | Developing (60–85%) | Needs Work (<60%) |
+| What We Look For | Marks | Excellent (90–100%) | Developing (60–85%) | Needs Work (<60%) |
 | :--- | :---: | :--- | :--- | :--- |
-| **Pre-Lab Algorithm & Flowchart (`CO1`, `CO2`)** | 15 | Clear flowchart/pseudocode matching numerical equations; pre-lab quiz passed | Minor missing boundary or loop condition | Missing or copied without steps |
-| **From-Scratch Implementation (`CO1`, `CO3`)** | 35 | All required functions implemented cleanly without forbidden library shortcuts; all self-checks pass | Core logic works with minor edge-case failures | Uses black-box shortcut or fails execution |
-| **Numerical Verification & Edge Cases (`CO3`, `CO4`)** | 20 | Error scaling / convergence / conservation verified quantitatively against reference | Partial verification; step-size sensitivity omitted | No verification or incorrect comparison |
-| **Scientific Plots & Formatting (`CO2`)** | 15 | Multi-panel figures with title, axis labels, units, legends; exported cleanly | Plots generated but missing units or labels | Broken, unreadable, or missing plots |
-| **Physical Interpretation & Live Checkoff (`CO2`, `CO4`)** | 15 | Accurate physics discussion; confidently explains live parameter tweak in lab | Superficial interpretation; hesitates on parameter effect | Cannot explain own code or physical meaning |
+| **Pre-Lab Algorithm & Flowchart (`CO1`, `CO2`)** | 15 | Clear flowchart/steps matching the equations; tutorial prep complete | Minor missing loop condition or boundary check | Missing or incomplete steps |
+| **Your Python Implementation (`CO1`, `CO3`)** | 35 | All tasks implemented cleanly from scratch; every self-check passes | Core idea works with small edge-case bugs | Does not run or skips core logic |
+| **Verification & Error Checks (`CO3`, `CO4`)** | 20 | Error scaling, convergence, or conservation verified quantitatively | Partial check; step-size or limit test missing | No verification shown |
+| **Plots & Presentation (`CO2`)** | 15 | Clear figures with titles, axis labels, physical units, and legends | Plots appear but lack labels or units | Plots missing or unreadable |
+| **Physics Explanation & Lab Checkoff (`CO2`, `CO4`)** | 15 | Clear physical reasoning; confidently explains live parameter changes | Brief explanation; unsure why curves change | Cannot explain own code or output |
 
 ---
 
-## 2. Final Computational Physics Project Rubric (100 Points)
+## 2. Final Project Rubric (100 Points)
 
-| Criterion | Weight | Evaluation Focus |
+| Component | Marks | What Matters Most |
 | :--- | :---: | :--- |
-| **Algorithm Design & Mathematical Formulation (`CO1`, `CO3`)** | 25 | Clear governing equations, discretization/numerical method justification, group division of work |
-| **Code Quality & Reproducibility (`CO1`, `CO4`)** | 25 | Modular `.py` solver + cleanly executed `.ipynb` (`Restart & Run All` verified), no errors |
-| **Scientific Visualization (`CO2`)** | 25 | Informative multi-variable plots (time series, phase portraits, error plots, heatmaps) with units |
-| **Physical Analysis, Report & Viva (`CO2`, `CO4`)** | 25 | Insightful parameter exploration, physical interpretation, concise report, oral defense |
+| **Physics Formulation & Algorithm (`CO1`, `CO3`)** | 25 | Clear governing equations, justified numerical method, fair group contribution |
+| **Clean Code & Reproducibility (`CO1`, `CO4`)** | 25 | Modular `.py` solver and cleanly executed `.ipynb` (`Restart & Run All` works with zero errors) |
+| **Scientific Plots (`CO2`)** | 25 | Informative multi-variable plots (time series, phase portraits, error plots) with proper units |
+| **Analysis, Report & Presentation (`CO2`, `CO4`)** | 25 | Meaningful parameter study, clear physical interpretation, concise report, and viva defense |

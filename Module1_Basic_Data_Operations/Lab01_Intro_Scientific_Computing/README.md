@@ -1,39 +1,44 @@
-# Lab 01: Introduction to Scientific Computing and Error Analysis
+# Lab 01: Getting Started with Scientific Computing and Approximation Errors
 
 **Module:** 1 (CO2)  
-**Run:** `python -m Module1_Basic_Data_Operations.Lab01_Intro_Scientific_Computing.lab01_starter`
+**How to Run:** `python -m Module1_Basic_Data_Operations.Lab01_Intro_Scientific_Computing.lab01_starter`
 
-## 1. Physics and Mathematical Background
+Welcome to your first lab! Today we will practice writing clean Python loops and functions from scratch, and see first-hand why computers do not give "infinite precision" answers.
 
-Scientific computation requires representing continuous functions with finite series and finite-precision arithmetic. Two fundamental error sources arise in every numerical calculation:
+## 1. What You Need to Know
 
-- **Truncation error:** Error introduced by stopping an infinite series after $n$ terms, such as the Maclaurin expansions:
+Whenever we evaluate a smooth function like $\sin(x)$ or $\cos(x)$ on a computer, two kinds of error show up:
+
+- **Truncation error** happens when we stop an infinite Maclaurin series after $n$ terms:
   $$\sin(x) = \sum_{k=0}^{n-1} \frac{(-1)^k x^{2k+1}}{(2k+1)!}, \qquad \cos(x) = \sum_{k=0}^{n-1} \frac{(-1)^k x^{2k}}{(2k)!}$$
-- **Rounding error:** Error caused by representing real numbers with a finite number of decimal or binary digits.
-- **Error definitions:** $E_{\text{abs}} = |y_{\text{exact}} - y_{\text{approx}}|$ and $E_{\%} = \frac{E_{\text{abs}}}{|y_{\text{exact}}|} \times 100\%$.
+- **Rounding error** happens because computers store real numbers using a finite number of digits.
 
-## 2. Algorithm Overview
+We measure both using **absolute error** $E_{\text{abs}} = |y_{\text{exact}} - y_{\text{approx}}|$ and **percentage error** $E_{\%} = \frac{E_{\text{abs}}}{|y_{\text{exact}}|} \times 100\%$.
 
-1. Initialize an accumulator `total = 0.0` and sign factor `(-1)^k`.
+## 2. How to Structure the Loop
+
+1. Start an accumulator `total = 0.0`.
 2. Loop over term index `k = 0, 1, ..., n - 1`.
-3. Add each term to `total` (or update the next term recursively from the previous term to avoid large factorials).
-4. Compare `total` against `math.sin(x)` or `math.cos(x)` to tabulate absolute and percentage errors.
+3. Add each term to `total` (or update the next term directly from the previous term so factorials never grow huge).
+4. Compare your estimate against Python's `math.sin(x)` or `math.cos(x)`.
 
-## 3. Worked Demonstration and Reference Plot
+## 3. Look at the Worked Example First
 
-Running `lab01_starter.py` executes a complete worked demonstration that compares truncation error vs. rounding error on `0.00545828`, generates a geometric progression, and plots the exponential drop in truncation error for $\sin(x)$ and $\cos(x)$ as $n$ increases.
+Open `lab01_starter.py` and run it in Anaconda Prompt. The worked example compares 3-decimal truncation vs. rounding error on `0.00545828`, builds a geometric progression, and plots how quickly Taylor errors shrink as you add terms:
 
 ![Lab 01 Reference Plot](../../assets/figures/lab01_example.png)
 
-## 4. Coding Tasks in `lab01_starter.py`
+## 4. Your Coding Tasks in `lab01_starter.py`
 
+Once you see how the worked example runs, complete these three functions:
 1. `fibonacci_sequence(n)`: Return the first `n` Fibonacci numbers using a `for` loop.
-2. `taylor_sin_table(x, max_terms)`: Compute `(n_terms, approx, abs_error, pct_error)` for $\sin(x)$ across `1..max_terms`.
-3. `taylor_cos_fast(x, tol)`: Compute $\cos(x)$ via term recurrence $t_k = -t_{k-1} \frac{x^2}{(2k-1)(2k)}$ until $|t_k| < \text{tol}$.
+2. `taylor_sin_table(x, max_terms)`: Return `(n_terms, approx, abs_error, pct_error)` for $\sin(x)$ across `1..max_terms`.
+3. `taylor_cos_fast(x, tol)`: Compute $\cos(x)$ using the recurrence $t_k = -t_{k-1} \frac{x^2}{(2k-1)(2k)}$ until $|t_k| < \text{tol}$.
 
-## 5. Additional Practice Problems
+## 5. Extra Practice Problems
 
-1. **Permutation Calculator:** Write a function `permutation_npr(n, r)` using `if` validation ($0 \le r \le n$) and a loop-based factorial function, and test it on $P(8, 3)$ and $P(10, 4)$.
-2. **Cosine Error Table:** Evaluate $\cos(\pi/3)$ using $n = 2, 3, 4, 5$ Taylor terms and print a clean table of estimated value, absolute error, and percentage error.
-3. **Harmonic and Alternating Series:** Compute the partial sums of $\sum_{k=1}^{N} \frac{(-1)^{k+1}}{k}$ for $N = 10, 100, 1000$ and plot its convergence toward $\ln(2)$.
-4. **Catastrophic Cancellation:** Compare $(1 - \cos x) / x^2$ vs. $2\sin^2(x/2) / x^2$ for $x = 10^{-1}, 10^{-3}, \dots, 10^{-8}$ and observe where floating-point subtraction loses accuracy.
+Try these on your own once the starter checks pass:
+1. **Permutation Calculator:** Write `permutation_npr(n, r)` using an `if` check ($0 \le r \le n$) and a loop-based factorial helper, and test it on $P(8, 3)$ and $P(10, 4)$.
+2. **Cosine Error Table:** Evaluate $\cos(\pi/3)$ using $n = 2, 3, 4, 5$ Taylor terms and print a clean table of value, absolute error, and percentage error.
+3. **Alternating Harmonic Series:** Sum $\sum_{k=1}^{N} \frac{(-1)^{k+1}}{k}$ for $N = 10, 100, 1000$ and plot its convergence toward $\ln(2)$.
+4. **Cancellation Trap:** Compare $(1 - \cos x) / x^2$ against $2\sin^2(x/2) / x^2$ for $x = 10^{-1}, 10^{-3}, \dots, 10^{-8}$ and notice where subtraction loses digits.

@@ -10,33 +10,37 @@
 
 # PHY1003 - Introduction to Computational Physics
 
-Course materials, Python problem templates, tutorials, and project guidelines for **PHY1003 - Introduction to Computational Physics** (Course Type: **LTP**, **4 Credits**, **40 Lecture Hours**), aligned with [PHYSICS_LTP_PHY1003_Introduction to Computational Physics.pdf](PHYSICS_LTP_PHY1003_Introduction%20to%20Computational%20Physics.pdf).
+Welcome to **PHY1003 - Introduction to Computational Physics**! In this 4-credit course (40 lecture hours, LTP format), we use Python to turn physics equations into working simulations, data visualizations, and numerical experiments. Everything in this repository follows our official syllabus: [PHYSICS_LTP_PHY1003_Introduction to Computational Physics.pdf](PHYSICS_LTP_PHY1003_Introduction%20to%20Computational%20Physics.pdf).
 
 ---
 
-## Course Outcomes (CO1-CO4)
+## What You Will Learn (Course Outcomes)
 
-| CO | Description |
+By the end of the semester, you will be able to:
+
+| CO | What You Will Be Able to Do |
 | :--- | :--- |
-| **CO1** | Utilize computers to formulate and solve basic problems in physics |
-| **CO2** | Use the computational tools and methodology to communicate ideas and explanations |
-| **CO3** | Numerically solve the linear and non-linear system of equations |
-| **CO4** | Develop the basic understanding of scientific simulation and modeling |
+| **CO1** | Formulate and solve physics problems step by step using a computer |
+| **CO2** | Use computational tools and clear plots to explain physical behavior |
+| **CO3** | Solve linear and non-linear systems of equations numerically |
+| **CO4** | Build and test your own scientific simulations and physical models |
 
 ---
 
-## Coding Workflow and Course Structure
+## How We Code and Learn Together
 
-This repository is designed for students working from **Anaconda Command Prompt** with standard text editors (**Notepad**, **Python IDLE**, or **Spyder**) as well as local **Jupyter Notebook**:
+We have structured the workflow so you build genuine Python skill before moving into interactive notebooks:
 
-- **Modules 1-3 (`Lab01`-`Lab14`):** Standalone Python scripts (`.py`) executed from Anaconda Command Prompt (`python -m ...`). Students write core numerical methods from first principles to build solid Python and algorithmic fluency.
-- **Modules 4-5 (`Lab15`-`Lab26`) and Final Project:** Modular Python solver files (`.py`) paired with local Anaconda Jupyter Notebooks (`.ipynb`) for plotting particle trajectories, phase-space diagrams, and oscillatory motion.
-- **Individualized Parameters (`src/seeding.py`):** Each lab computes student-specific physical parameters from the student's university registration number for independent practice and reproducible grading.
-- **Google Classroom and GitHub Classroom Support:** Standardized evaluation rubrics ([RUBRIC.md](RUBRIC.md)), self-check functions ([src/checks.py](src/checks.py)), and automated checks ([.github/workflows/classroom.yml](.github/workflows/classroom.yml)).
+- **Modules 1 to 3 (`Lab01`–`Lab14`):** You will write standalone Python scripts (`.py`) in a plain editor such as **Notepad**, **Python IDLE**, or **Spyder**, and run them yourself from **Anaconda Command Prompt** (`python -m ...`). Writing loops, conditions, and numerical methods from first principles helps you understand how every step works—and prepares you directly for writing clean code and algorithms on paper as well.
+- **Modules 4 and 5 (`Lab15`–`Lab26`) & Final Project:** Once you are comfortable with Python functions and arrays, you will keep your physics solver in a clean `.py` file and pair it with a local **Jupyter Notebook** (`.ipynb`) to explore particle trajectories, phase-space ellipses, and oscillations interactively.
+- **Your Own Parameters (`src/seeding.py`):** In several labs, entering your registration number generates your own set of physical constants. Compare methods with your classmates, but make sure you understand and run your own numbers and plots!
+- **Google Classroom and GitHub Classroom:** Submit your completed scripts, notebooks, and PDF reports in Google Classroom according to [RUBRIC.md](RUBRIC.md). Automated sanity checks are also included in [src/checks.py](src/checks.py) and [.github/workflows/classroom.yml](.github/workflows/classroom.yml).
 
 ---
 
-## Quick Start (Anaconda Command Prompt)
+## Getting Started in 4 Quick Commands
+
+Open **Anaconda Command Prompt** and run:
 
 ```bash
 git clone https://github.com/SharadCTripathi/PHY1003-Introduction-to-Computational-Physics-Lab.git
@@ -46,30 +50,30 @@ python setup/verify_environment.py
 python -m setup.Lab00_Python_Quickstart
 ```
 
-See [setup/README.md](setup/README.md) for editor setup and Google Classroom submission instructions.
+If this is your first time using Anaconda Prompt or Python, read [setup/README.md](setup/README.md) first—it walks you through every step slowly and clearly.
 
 ---
 
-## Course Modules
+## Course Roadmap and Folders
 
-| Section | Title | Lecture Hrs | COs | Format | Folder |
+| Section | What We Cover | Hrs | COs | Format | Folder |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| **Setup** | Environment Check and Python Quickstart | - | - | `.py` | [setup/](setup/README.md) |
-| **Module 1** | Basic Data Operations (`Lab01`-`Lab04` + Tutorial) | 5 | CO2 | `.py` | [Module1_Basic_Data_Operations/](Module1_Basic_Data_Operations/README.md) |
-| **Module 2** | Mathematical Physics I (`Lab05`-`Lab08` + Tutorial) | 8 | CO1-CO3 | `.py` | [Module2_Mathematical_Physics_I/](Module2_Mathematical_Physics_I/README.md) |
-| **Module 3** | Mathematical Physics II (`Lab09`-`Lab14` + Tutorial) | 10 | CO1-CO3 | `.py` | [Module3_Mathematical_Physics_II/](Module3_Mathematical_Physics_II/README.md) |
-| **Module 4** | Particle Dynamics I (`Lab15`-`Lab20` + Tutorial) | 8 | CO1-CO4 | `.py` + `.ipynb` | [Module4_Particle_Dynamics_I/](Module4_Particle_Dynamics_I/README.md) |
-| **Module 5** | Particle Dynamics II (`Lab21`-`Lab26` + Tutorial) | 7 | CO1-CO4 | `.py` + `.ipynb` | [Module5_Particle_Dynamics_II/](Module5_Particle_Dynamics_II/README.md) |
-| **Guest Lecture** | Contemporary Topic in Computational Physics | 2 | CO1-CO4 | Reading | [Contemporary_Topic/](Contemporary_Topic/README.md) |
-| **Final Project** | Computational Physics Investigation (10 Topics) | - | CO1-CO4 | `.py` + `.ipynb` | [Final_Project/](Final_Project/README.md) |
+| **Setup** | Environment check and Python refresher | - | - | `.py` | [setup/](setup/README.md) |
+| **Module 1** | Basic Data Operations (`Lab01`–`Lab04` + Tutorial) | 5 | CO2 | `.py` | [Module1_Basic_Data_Operations/](Module1_Basic_Data_Operations/README.md) |
+| **Module 2** | Mathematical Physics I (`Lab05`–`Lab08` + Tutorial) | 8 | CO1–CO3 | `.py` | [Module2_Mathematical_Physics_I/](Module2_Mathematical_Physics_I/README.md) |
+| **Module 3** | Mathematical Physics II (`Lab09`–`Lab14` + Tutorial) | 10 | CO1–CO3 | `.py` | [Module3_Mathematical_Physics_II/](Module3_Mathematical_Physics_II/README.md) |
+| **Module 4** | Particle Dynamics I (`Lab15`–`Lab20` + Tutorial) | 8 | CO1–CO4 | `.py` + `.ipynb` | [Module4_Particle_Dynamics_I/](Module4_Particle_Dynamics_I/README.md) |
+| **Module 5** | Particle Dynamics II (`Lab21`–`Lab26` + Tutorial) | 7 | CO1–CO4 | `.py` + `.ipynb` | [Module5_Particle_Dynamics_II/](Module5_Particle_Dynamics_II/README.md) |
+| **Guest Lecture** | Contemporary Topic in Computational Physics | 2 | CO1–CO4 | Reading | [Contemporary_Topic/](Contemporary_Topic/README.md) |
+| **Final Project** | Group Physics Investigation (10 Topics) | - | CO1–CO4 | `.py` + `.ipynb` | [Final_Project/](Final_Project/README.md) |
 
-See [SYLLABUS_MAPPING.md](SYLLABUS_MAPPING.md) for the weekly schedule and [data/README.md](data/README.md) for the included CSV datasets.
+You can check the week-by-week plan in [SYLLABUS_MAPPING.md](SYLLABUS_MAPPING.md) and see the included offline datasets in [data/README.md](data/README.md).
 
 ---
 
-## Prescribed Textbooks and References
+## Books We Follow
 
-### Text Books
+### Textbooks
 1. B. A. Stickler, E. Schachinger, *Basic Concepts in Computational Physics*, Springer (2016).
 2. R. H. Landau, M. J. Paez, C. C. Bordeianu, *Computational Physics: Problem Solving with Python*, Wiley-VCH (2015).
 
@@ -80,9 +84,9 @@ See [SYLLABUS_MAPPING.md](SYLLABUS_MAPPING.md) for the weekly schedule and [data
 
 ---
 
-## Citation and License
+## License and Citation
 
-- Python code templates and test files are licensed under the **MIT License**; course manuals and datasets are licensed under **CC BY-NC 4.0** (see [LICENSE](LICENSE)).
-- If you use this material for teaching, research, or academic purposes, please cite:
+- Python code templates and test scripts are shared under the **MIT License**; lab manuals and datasets are shared under **CC BY-NC 4.0** (see [LICENSE](LICENSE)).
+- If you use this material in your teaching or study, please cite:
 
 > Tripathi, S. C. (2026). *PHY1003 - Introduction to Computational Physics*. School of Advanced Sciences and Languages, VIT Bhopal University. GitHub Repository.

@@ -1,14 +1,14 @@
-# Tutorial 01 – Fundamentals, Data Taxonomy & Curve Fitting Algorithms
+# Tutorial 01: Warm-Up Algorithms and Curve Fitting
 
-Complete these pen-and-paper exercises **before** opening your editor for Labs 01–04.
+Before you open your editor for Labs 01–04, take a notebook and pen and work through these five short exercises. Writing the logic on paper first makes coding much faster.
 
-1. **Flowchart Design:** Draw a structured flowchart using `if` statements, loops, and functions to compute permutation $P(n, r) = \frac{n!}{(n-r)!}$ and validate $0 \le r \le n$.
-2. **Compiler vs. Interpreter:** Compare compilation and interpretation with one concrete advantage and disadvantage of each; note how Python executes bytecode.
-3. **Data Classification:** Classify each variable as **Qualitative (Nominal / Ordinal)** or **Numerical (Discrete / Continuous)** and state which plot suits it best:
-   - Batch code (`A1`, `B1`, `C1`)
-   - Lab confidence rating (`Low`, `Medium`, `High`)
-   - Number of pendulum swings counted (`1, 2, 3, ...`)
+1. **Draw a Flowchart for $P(n, r)$:** Sketch a clean flowchart using `if` checks, a loop, and a function to compute $P(n, r) = \frac{n!}{(n-r)!}$ while verifying $0 \le r \le n$.
+2. **How Code Runs:** Explain in your own words how a compiler differs from an interpreter, give one strength and one limitation of each, and note how Python executes your script.
+3. **Classify Your Variables:** Label each of the following as **Qualitative (Nominal or Ordinal)** or **Quantitative (Discrete or Continuous)**, and choose the best chart to display it:
+   - Lab batch (`A1`, `B1`, `C1`)
+   - Confidence rating (`Low`, `Medium`, `High`)
+   - Number of pendulum oscillations counted (`1, 2, 3, ...`)
    - Measured oscillation period $T$ in seconds (`1.42, 1.45, ...`)
-4. **Taylor Truncation Error:** Write the Maclaurin expansion for $\cos(x)$ up to $n=4$ terms and compute the absolute & percentage error at $x = \pi/3$.
-5. **Least-Squares Normal Equations:** Derive the $2 \times 2$ normal equations for fitting $y = m x + c$ to $N$ points $(x_i, y_i)$ and verify by hand on $(1, 2), (2, 3), (3, 5), (4, 7)$. Also write the $3 \times 3$ normal system for a second-order polynomial $y = a_0 + a_1 x + a_2 x^2$.
-6. **Plotting Script Practice:** Write a short Python script on paper using `matplotlib.pyplot` to plot two experimental time-series curves with labeled axes and a legend.
+4. **Taylor Series by Hand:** Write the first $n = 4$ terms of $\cos(x)$ around $x = 0$, and calculate the absolute and percentage error at $x = \pi/3$.
+5. **Derive the Fitting Equations:** Derive the $2 \times 2$ normal equations for fitting $y = m x + c$ to $N$ points $(x_i, y_i)$ and test your formula by hand on $(1, 2), (2, 3), (3, 5), (4, 7)$. Next, write down the $3 \times 3$ normal equations for a quadratic curve $y = a_0 + a_1 x + a_2 x^2$.
+6. **Quick Plotting Script:** On paper, write a short Python script using `matplotlib.pyplot` to plot two experimental curves over time with labeled axes, a title, and a legend.

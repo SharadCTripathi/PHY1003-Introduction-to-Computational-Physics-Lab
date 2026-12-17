@@ -1,30 +1,30 @@
-# Lab 07: Loop Matrix Multiplication, Symmetric Split, and Gauss Elimination
+# Lab 07: Matrix Multiplication and Gaussian Elimination
 
 **Module:** 2 (CO1, CO2, CO3)  
-**Run:** `python -m Module2_Mathematical_Physics_I.Lab07_Matrix_Operations_Gauss_Elimination.lab07_starter`
+**How to Run:** `python -m Module2_Mathematical_Physics_I.Lab07_Matrix_Operations_Gauss_Elimination.lab07_starter`
 
-## 1. Physics and Mathematical Background
+Linear systems $A \mathbf{x} = \mathbf{b}$ appear whenever multiple springs, electrical loops, or curve-fitting parameters depend on one another. Today you will write matrix multiplication using loops and build a Gaussian elimination solver with partial pivoting.
 
-Linear systems $A \mathbf{x} = \mathbf{b}$ govern DC resistor networks, coupled spring equilibria, and least-squares normal equations.
+## 1. Key Methods
 
-- **Matrix product:** $C_{ij} = \sum_{k=1}^{n} A_{ik} B_{kj}$ for $A \in \mathbb{R}^{m\times n}$ and $B \in \mathbb{R}^{n\times p}$.
-- **Symmetric / skew-symmetric split:** Any square matrix $A$ decomposes uniquely into $A = S + K$ where $S = \frac{1}{2}(A + A^T)$ and $K = \frac{1}{2}(A - A^T)$.
-- **Gaussian elimination with partial pivoting:** Swapping the current row with the row having the largest absolute pivot avoids division by zero and reduces floating-point round-off error before back-substitution.
+- **Loop Matrix Product:** For $A \in \mathbb{R}^{m\times n}$ and $B \in \mathbb{R}^{n\times p}$, each entry is $C_{ij} = \sum_{k=1}^{n} A_{ik} B_{kj}$.
+- **Symmetric Split:** Any square matrix splits uniquely into $A = S + K$, where $S = \frac{1}{2}(A + A^T)$ is symmetric and $K = \frac{1}{2}(A - A^T)$ is skew-symmetric.
+- **Partial Pivoting:** Before eliminating column $k$, swap row $k$ with the row having the largest $|M_{ik}|$ below it. That prevents division by zero and keeps rounding error small.
 
-## 2. Worked Demonstration and Reference Plot
+## 2. Worked Example and Reference Plot
 
-The worked example solves a 3-mass coupled static spring chain ($K \mathbf{x} = \mathbf{f}$) and plots the stiffness matrix $K$ alongside the equilibrium displacements of each mass.
+Run `lab07_starter.py` to solve a 3-mass coupled spring static equilibrium system $K\mathbf{x} = \mathbf{f}$ and visualize both the stiffness matrix $K$ and the resulting displacements:
 
 ![Lab 07 Reference Plot](../../assets/figures/lab07_example.png)
 
-## 3. Coding Tasks in `lab07_starter.py`
+## 3. Your Coding Tasks in `lab07_starter.py`
 
 1. `matmul_loops(A, B)`: Multiply two matrices using nested `for` loops (without `@` or `np.matmul`).
-2. `symmetric_skew_split(A)`: Decompose square matrix $A$ into symmetric and skew-symmetric parts.
-3. `gauss_elimination_solve(A, b)`: Solve $A \mathbf{x} = \mathbf{b}$ using partial pivoting and back-substitution.
+2. `symmetric_skew_split(A)`: Return `(S, K)` for any square matrix `A`.
+3. `gauss_elimination_solve(A, b)`: Solve $A\mathbf{x} = \mathbf{b}$ using partial pivoting and back-substitution.
 
-## 4. Additional Practice Problems
+## 4. Extra Practice Problems
 
-1. **Three-Equation System:** Solve $2x + 3y - z = 5$, $4x - y + 2z = 6$, $-x + 5y + 3z = 7$ using your Gaussian elimination function and verify the residual $\|A\mathbf{x} - \mathbf{b}\|$.
-2. **Zero-Pivot Stress Test:** Test your solver on $x + y + z = 3$, $x + y + 2z = 4$, $2x + 3y + z = 6$ where a solver without row pivoting fails.
-3. **Runtime Comparison:** Compare the execution time of triple-loop `matmul_loops` vs. `A @ B` for $100 \times 100$ matrices.
+1. **Three-Equation Linear System:** Solve $2x + 3y - z = 5$, $4x - y + 2z = 6$, $-x + 5y + 3z = 7$ using your solver and print the residual $\|A\mathbf{x} - \mathbf{b}\|$.
+2. **Zero-Pivot Test:** Test your pivoting logic on $x + y + z = 3$, $x + y + 2z = 4$, $2x + 3y + z = 6$ (where naive elimination without pivoting divides by zero).
+3. **Timing Loops vs. NumPy:** Compare how long `matmul_loops` takes versus `A @ B` on $100 \times 100$ random matrices.

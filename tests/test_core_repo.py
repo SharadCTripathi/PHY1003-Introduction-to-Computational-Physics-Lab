@@ -11,7 +11,7 @@ import nbformat
 import pandas as pd
 
 from src.checks import assert_allclose, assert_shape
-from src.seeding import get_lab_params, roll_to_seed
+from src.seeding import get_lab_params, reg_to_seed
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -46,9 +46,9 @@ ALL_LAB_MODULES = [
 
 
 def test_seeding_determinism_and_uniqueness() -> None:
-    s1 = roll_to_seed("24BCE1001", "LAB01")
-    s2 = roll_to_seed("24bce1001 ", "lab01")
-    s3 = roll_to_seed("24BCE1002", "LAB01")
+    s1 = reg_to_seed("24BCE1001", "LAB01")
+    s2 = reg_to_seed("24bce1001 ", "lab01")
+    s3 = reg_to_seed("24BCE1002", "LAB01")
     assert s1 == s2
     assert s1 != s3
     for lab_num in (1, 5, 9, 15, 21):

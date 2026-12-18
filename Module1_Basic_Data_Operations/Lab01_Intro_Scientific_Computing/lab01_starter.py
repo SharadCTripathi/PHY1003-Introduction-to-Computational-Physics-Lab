@@ -15,7 +15,7 @@ from src.checks import assert_allclose, run_task
 from src.plotting import finalize_figure
 from src.seeding import get_lab_params
 
-ROLL_NO = "24PHY0000"
+REGISTRATION_NUMBER = "24PHY0000"
 
 
 def worked_example_series_and_errors(output_path=None) -> None:
@@ -74,9 +74,9 @@ def taylor_cos_fast(x: float, tol: float = 1e-12) -> tuple[float, int]:
 
 
 def main() -> None:
-    params = get_lab_params(ROLL_NO, "LAB01")
+    params = get_lab_params(REGISTRATION_NUMBER, "LAB01")
     x_eval = params["x_eval"]
-    print(f"Student {ROLL_NO} -> x_eval = {x_eval} rad")
+    print(f"Student {REGISTRATION_NUMBER} -> x_eval = {x_eval} rad")
 
     worked_example_series_and_errors()
 

@@ -1,7 +1,7 @@
-"""Deterministic student registration seeding for PHY1003 labs.
+"""Deterministic student Registration Number seeding for PHY1003 labs.
 
-Each student enters their university registration number once per lab.
-The same registration number and lab identifier always generate identical
+Each student enters their university Registration Number once per lab.
+The same Registration Number and lab identifier always generate identical
 physical parameters for reproducible evaluation.
 """
 
@@ -13,23 +13,23 @@ from typing import Any
 import numpy as np
 
 
-def roll_to_seed(roll_no: str, lab_id: str) -> int:
-    """Convert a student registration number and lab ID into a 32-bit integer seed."""
-    cleaned = str(roll_no).strip().upper()
+def reg_to_seed(registration_number: str, lab_id: str) -> int:
+    """Convert a student Registration Number and lab ID into a 32-bit integer seed."""
+    cleaned = str(registration_number).strip().upper()
     if not cleaned:
-        raise ValueError("roll_no must be a non-empty string.")
+        raise ValueError("registration_number must be a non-empty string.")
     digest = hashlib.sha256(f"{cleaned}:{lab_id.strip().upper()}".encode("utf-8")).digest()
     return int.from_bytes(digest[:4], byteorder="big", signed=False)
 
 
-def roll_to_rng(roll_no: str, lab_id: str) -> np.random.Generator:
+def reg_to_rng(registration_number: str, lab_id: str) -> np.random.Generator:
     """Return a seeded NumPy random generator for a student and lab."""
-    return np.random.default_rng(roll_to_seed(roll_no, lab_id))
+    return np.random.default_rng(reg_to_seed(registration_number, lab_id))
 
 
-def get_lab_params(roll_no: str, lab_id: str) -> dict[str, Any]:
+def get_lab_params(registration_number: str, lab_id: str) -> dict[str, Any]:
     """Return reproducible physical parameters for a given student and lab."""
-    rng = roll_to_rng(roll_no, lab_id)
+    rng = reg_to_rng(registration_number, lab_id)
     key = lab_id.strip().upper()
 
     if key in {"LAB01", "LAB02", "LAB03", "LAB04"}:

@@ -13,9 +13,9 @@ import numpy as np
 
 from src.checks import assert_allclose, run_task
 from src.plotting import finalize_figure
-from src.seeding import get_lab_params, roll_to_rng
+from src.seeding import get_lab_params, reg_to_rng
 
-ROLL_NO = "24PHY0000"
+REGISTRATION_NUMBER = "24PHY0000"
 
 
 def worked_example_mc_and_binomial(rng: np.random.Generator, output_path=None) -> None:
@@ -73,9 +73,9 @@ def central_limit_demo(sample_size: int, n_experiments: int, rng: np.random.Gene
 
 
 def main() -> None:
-    rng = roll_to_rng(ROLL_NO, "LAB09")
-    params = get_lab_params(ROLL_NO, "LAB09")
-    print(f"Student {ROLL_NO} -> n_trials = {params['n_trials']}")
+    rng = reg_to_rng(REGISTRATION_NUMBER, "LAB09")
+    params = get_lab_params(REGISTRATION_NUMBER, "LAB09")
+    print(f"Student {REGISTRATION_NUMBER} -> n_trials = {params['n_trials']}")
     worked_example_mc_and_binomial(rng)
 
     def check_lcg() -> None:

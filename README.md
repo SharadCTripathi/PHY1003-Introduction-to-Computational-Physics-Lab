@@ -33,7 +33,7 @@ We have structured the workflow so you build genuine Python skill before moving 
 
 - **Modules 1 to 3 (`Lab01`–`Lab14`):** You will write standalone Python scripts (`.py`) in a plain editor such as **Notepad**, **Python IDLE**, or **Spyder**, and run them yourself from **Anaconda Command Prompt** (`python -m ...`). Writing loops, conditions, and numerical methods from first principles helps you understand how every step works—and prepares you directly for writing clean code and algorithms on paper as well.
 - **Modules 4 and 5 (`Lab15`–`Lab26`) & Final Project:** Once you are comfortable with Python functions and arrays, you will keep your physics solver in a clean `.py` file and pair it with a local **Jupyter Notebook** (`.ipynb`) to explore particle trajectories, phase-space ellipses, and oscillations interactively.
-- **Your Own Parameters (`src/seeding.py`):** In several labs, entering your registration number generates your own set of physical constants. Compare methods with your classmates, but make sure you understand and run your own numbers and plots!
+- **Your Own Parameters (`src/seeding.py`):** In several labs, entering your **Registration Number** generates your own set of physical constants. Compare methods with your classmates, but make sure you understand and run your own numbers and plots!
 - **Google Classroom and GitHub Classroom:** Submit your completed scripts, notebooks, and PDF reports in Google Classroom according to [RUBRIC.md](RUBRIC.md). Automated sanity checks are also included in [src/checks.py](src/checks.py) and [.github/workflows/classroom.yml](.github/workflows/classroom.yml).
 
 ---

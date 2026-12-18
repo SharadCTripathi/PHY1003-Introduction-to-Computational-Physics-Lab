@@ -51,7 +51,7 @@ Running with `python -m` is a helpful habit because Python automatically finds `
 ## 3. What to Upload on Google Classroom
 
 For every lab assignment, make sure you include:
-1. Your code renamed with your registration number:
-   - Modules 1–3: `<RollNo>_labXX.py` along with the plot images saved in `outputs/` (or combined into `<RollNo>_LabXX_Report.pdf`).
-   - Modules 4–5: `<RollNo>_labXX_solver.py`, `<RollNo>_labXX_simulation.ipynb`, and `<RollNo>_LabXX_Report.pdf`.
+1. Your code renamed with your **Registration Number**:
+   - Modules 1–3: `<RegistrationNumber>_labXX.py` along with the plot images saved in `outputs/` (or combined into `<RegistrationNumber>_LabXX_Report.pdf`).
+   - Modules 4–5: `<RegistrationNumber>_labXX_solver.py`, `<RegistrationNumber>_labXX_simulation.ipynb`, and `<RegistrationNumber>_LabXX_Report.pdf`.
 2. Verify that all `[PASS]` self-checks appear when you run your file, and be ready to explain how changing a physical parameter affects your plot during lab checkoff!

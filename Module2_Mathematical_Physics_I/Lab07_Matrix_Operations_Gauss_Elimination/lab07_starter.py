@@ -13,7 +13,7 @@ from src.checks import assert_allclose, run_task
 from src.plotting import finalize_figure
 from src.seeding import get_lab_params
 
-ROLL_NO = "24PHY0000"
+REGISTRATION_NUMBER = "24PHY0000"
 
 
 def worked_example_spring_equilibrium(output_path=None) -> None:
@@ -67,7 +67,7 @@ def gauss_elimination_solve(A: np.ndarray, b: np.ndarray) -> np.ndarray:
 
 
 def main() -> None:
-    params = get_lab_params(ROLL_NO, "LAB07")
+    params = get_lab_params(REGISTRATION_NUMBER, "LAB07")
     worked_example_spring_equilibrium()
 
     def check_matmul() -> None:

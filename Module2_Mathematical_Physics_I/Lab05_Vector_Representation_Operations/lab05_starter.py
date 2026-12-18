@@ -15,7 +15,7 @@ from src.checks import assert_allclose, run_task
 from src.plotting import finalize_figure
 from src.seeding import get_lab_params
 
-ROLL_NO = "24PHY0000"
+REGISTRATION_NUMBER = "24PHY0000"
 
 
 def worked_example_vectors_and_kinematics(vec_a: list[float], vec_b: list[float], output_path=None) -> None:
@@ -84,9 +84,9 @@ def are_coplanar(u: list[float], v: list[float], w: list[float], tol: float = 1e
 
 
 def main() -> None:
-    params = get_lab_params(ROLL_NO, "LAB05")
+    params = get_lab_params(REGISTRATION_NUMBER, "LAB05")
     vec_a, vec_b = params["vec_a"], params["vec_b"]
-    print(f"Student {ROLL_NO} -> A={vec_a}, B={vec_b}")
+    print(f"Student {REGISTRATION_NUMBER} -> A={vec_a}, B={vec_b}")
     worked_example_vectors_and_kinematics(vec_a, vec_b)
 
     def check_dot_angle() -> None:
